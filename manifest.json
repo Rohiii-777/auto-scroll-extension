@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Auto Scroll",
+  "version": "1.0",
+  "description": "Auto scroll any webpage with adjustable speed.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_title": "Auto Scroll",
+    "default_popup": "popup.html"
+  }
+}
